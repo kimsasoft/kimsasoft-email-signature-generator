@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7f8">
+  <title>Estudio de firmas | Kimsasoft</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><img src="assets/isotipo.png" alt=""><span>KIMSA<span>SOFT</span></span><i></i><small>HERRAMIENTAS DE MARCA</small></div>
+    <span class="top-label"><span class="status-dot"></span> ESTUDIO DE FIRMA</span>
+  </header>
+
+  <main class="workspace">
+    <section class="intro">
+      <div><p class="eyebrow"><span>01</span> IDENTIDAD EN CADA MENSAJE</p><h1>Una buena firma<br>deja <em>huella.</em></h1></div>
+      <p class="intro-copy">Los detalles hacen la diferencia. Crea una firma profesional y lleva la identidad de Kimsasoft a cada correo.</p>
+    </section>
+
+    <div class="editor-layout">
+      <section class="panel form-panel" aria-labelledby="form-title">
+        <div class="panel-heading"><div><p class="section-label">PERSONALIZA TU FIRMA</p><h2 id="form-title">Tus datos</h2></div><span class="step-number">01 / 02</span></div>
+        <p class="panel-description">Completa la información que quieres compartir en tus correos.</p>
+        <form id="signature-form">
+          <div class="field"><label for="name">Nombre completo</label><input id="name" name="name" value="Lic. Sheyla Mosquera" maxlength="45"></div>
+          <div class="field"><label for="role">Cargo</label><input id="role" name="role" value="CEO - Chief Executive Officer" maxlength="55"></div>
+          <div class="field"><label for="phone">Teléfono</label><input id="phone" name="phone" value="+593 97 9164132" maxlength="40"></div>
+          <div class="field"><label for="email">Correo electrónico</label><input id="email" name="email" type="email" value="gerencia@kimsasoft.site" maxlength="55"></div>
+          <div class="field"><label for="address">Dirección</label><input id="address" name="address" value="Alberto Freile y Rafael Bustamante" maxlength="65"></div>
+          <div class="field"><label for="website">Sitio web</label><input id="website" name="website" value="kimsasoft.site" maxlength="55"></div>
+        </form>
+        <div class="form-footer"><span class="sparkle">✳</span> Tu información se actualiza automáticamente.</div>
+      </section>
+
+      <section class="preview-column" aria-labelledby="preview-title">
+        <div class="preview-heading"><div><p class="section-label">EL RESULTADO</p><h2 id="preview-title">Vista previa <span class="live"><span></span> EN VIVO</span></h2></div><span class="step-number">02 / 02</span></div>
+        <div class="preview-stage">
+          <div class="stage-top"><span>VISTA PREVIA DE CORREO</span><span>● ● ●</span></div>
+          <div class="email-mock"><div class="email-line"><span>Para</span><div></div></div><div class="email-line"><span>Asunto</span><div></div></div><div class="email-body"><p>Hola,</p><p>Espero que te encuentres muy bien.</p><p>Saludos,</p><div class="signature-wrap"><canvas id="signature" width="1200" height="600" aria-label="Vista previa de tu firma de correo"></canvas></div></div></div>
+          <div class="stage-bottom"><span>✧</span> Así se verá tu firma al final de tus correos.</div>
+        </div>
+        <div class="download-row"><div><strong>¿Todo listo?</strong><p>Descarga tu firma y agrégala a tu correo.</p></div><button id="download" type="button">Descargar firma <span>↓</span></button></div>
+        <p class="download-note">FORMATO PNG <span>•</span> FONDO BLANCO <span>•</span> ALTA RESOLUCIÓN</p>
+      </section>
+    </div>
+    <footer><span>HECHO PARA <strong>KIMSASOFT</strong></span><span>PEQUEÑOS DETALLES, GRANDES CONEXIONES <span class="footer-star">✳</span></span></footer>
+  </main>
+  <script src="assets/imagenes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
